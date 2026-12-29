@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 短视频工作流"
+  short_description: "从口播、实拍或相册出发，做分镜、代码动效、审片和交付"
+  default_prompt: "请用 $ai-short-video 把我提供的素材剪成短片，先定节奏和镜头，再导出并检查成片。"
